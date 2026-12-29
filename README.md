@@ -9,8 +9,8 @@ A minimalist Direct-to-Consumer (D2C) clothing electronic commerce web applicati
 - **Institution:** Aarambha College, Faculty of Management, Tribhuvan University, Bharatpur, Chitwan, Nepal
 
 ## Live Demo & Repository
+- **Live Storefront (Vercel):** https://wano-ecommerce-platform.vercel.app
 - **Source Repository (GitHub):** https://github.com/Sameer769dev/wano-ecommerce-platform
-- **Live Storefront (Vercel):** Deploy in one click via [Import to Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSameer769dev%2Fwano-ecommerce-platform) (`vercel.json` is pre-configured at the repository root)
 
 ## Core Features
 - **Editorial Minimalist Catalog:** Browse Wano garments with category filters (`All`, `Hoodies`, `Tees`, `Trousers`), size filter (`S`, `M`, `L`, `XL`), live keyword search, and price sorting.
