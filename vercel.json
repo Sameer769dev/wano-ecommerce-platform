@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd Website_Source/client && npm install && npm run build",
+  "outputDirectory": "Website_Source/client/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+Website_Source/client/node_modules/
+Website_Source/server/node_modules/
+dist/
+Website_Source/client/dist/
+.env
+Website_Source/server/.env
+.vercel/
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
