@@ -835,9 +835,9 @@ body {
 }
 
 .alert-ok {
-  background: rgba(110, 127, 107, 0.14);
-  color: var(--wano-sage-dark);
-  border: 1px solid rgba(110, 127, 107, 0.35);
+  background: #edf3ec;
+  color: #354733;
+  border: 1px solid #b5c7b2;
 }
 
 .alert-err {
@@ -1089,7 +1089,13 @@ body {
 .receipt-items li {
   display: flex;
   justify-content: space-between;
-  gap: 12px;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.receipt-items li strong {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .receipt-total {
